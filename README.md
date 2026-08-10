@@ -20,6 +20,16 @@ observable, secure, and driven by evidence.
 **Cloud & Infrastructure:** AWS, cloud migrations, Linux, Terraform / IaC
 **Data:** Python, Pandas, SQL / MySQL, Power BI, ETL pipelines
 **Security:** Threat analysis, security dashboards, cloud security fundamentals
+<p left>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg" alt="terraform" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="mysql" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="postgresql" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" alt="bash" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="45" height="45"/>
+</p>
 
 ---
 
@@ -27,14 +37,19 @@ observable, secure, and driven by evidence.
 
 | Project | What it shows |
 |---------|---------------|
+| [AWS 3-Tier Network (Terraform)](https://github.com/MrDoItRight/aws-three-tier-network-terraform) | IaC automation, VPC, ALB, private EC2, NAT Gateway, zero-trust security groups |
+| [AWS S3 Auto-Remediation (Terraform)](https://github.com/MrDoItRight/aws-s3-auto-remediation-terraform) | Event-driven DevSecOps pipeline: CloudTrail + EventBridge + Python Lambda + SNS |
 | [MySQL Trading Platform](https://github.com/MrDoItRight/MySQL-Trading-Platform) | ACID transactions, stored procedures, relational design for FinTech |
-| [Python ETL Pipeline](https://github.com/MrDoItRight/Python-ETL-Data-Cleaning) | End-to-end data cleaning and transformation with Pandas |
 | [Cybersecurity Attack Dashboard](https://github.com/MrDoItRight/cybersecurity-attack-analysis) | Interactive Power BI threat analysis for a SOC audience |
-| [Data Portfolio Website](https://github.com/MrDoItRight/data-portfolio-website) | Responsive site with a secure serverless AI feature |
 
-*Infrastructure-as-Code and DevSecOps projects landing soon.*
 
 ---
+
+### Certifications
+- ☁️ **AWS Certified AI Practitioner**
+- ☁️ **AWS Certified Cloud Practitioner**
+- 📊 **Microsoft Certified: Power BI Data Analyst**
+- 🔧 **CompTIA A+ Certified Technician**
 
 ## 🤝 Connect
 
