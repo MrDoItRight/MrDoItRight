@@ -11,7 +11,7 @@ observable, secure, and driven by evidence.
 🌍 Based in South Africa
 🔭 Leading an AI app generation platform, deploying on AWS
 🌱 Sharpening: Terraform / Infrastructure as Code, AWS networking, cloud security automation
-📫 Portfolio: https://kbrdataportfolio.netlify.app/
+📫 Portfolio: [https://kbr-portfolio.netlify.app/](https://kbr-portfolio.netlify.app/)
 
 ---
 
@@ -54,4 +54,4 @@ observable, secure, and driven by evidence.
 ## 🤝 Connect
 
 - 💼 LinkedIn: [ramarukb](https://linkedin.com/in/ramarukb)
-- 🌐 Portfolio: [kbrdataportfolio.netlify.app](https://kbrdataportfolio.netlify.app/)
+- 🌐 Portfolio: [https://kbr-portfolio.netlify.app/](https://kbr-portfolio.netlify.app/)
